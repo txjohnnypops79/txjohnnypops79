@@ -1,62 +1,110 @@
-# Hi there, I'm Johnny 👋
+# Hey, I'm Johnny 👋
 
-### Senior Technical Consultant | Software Developer | Technology Enthusiast
+### Senior Technical Consultant | Software Developer | Software Architect
 
-I'm passionate about software development, application architecture, automation, and building practical solutions to real-world problems.
+I'm a self-driven developer with a genuine curiosity for how things work and how they can be made better.
 
-Professionally, I work with enterprise inventory management software, reporting, analytics, internal development tools, and application integrations. Outside of work, I enjoy developing independent software projects, experimenting with new technologies, and game development.
+My professional background is in enterprise inventory management software, where I work closely with customers, business processes, SQL databases, reporting, integrations, and application development. Working directly with end users has shaped the way I approach software development. I like to understand the actual problem before writing the solution.
+
+Most of my development revolves around C#, .NET, Blazor, and SQL Server. I enjoy everything from designing database structures and application architecture to building user interfaces and automating repetitive tasks.
+
+I'm also the kind of person who will spend an entire weekend building a tool to save myself five minutes. 😄
 
 ## 💻 Technologies & Skills
 
-- C# / .NET
-- Blazor / ASP.NET Core
-- SQL Server / T-SQL
-- Entity Framework Core
-- REST APIs
+**Languages & Frameworks**
+- C#, .NET, ASP.NET Core
+- Blazor WebAssembly & Blazor Server
+- Windows Forms & .NET MAUI
 - HTML, CSS & JavaScript
-- Azure DevOps & GitHub
-- Software Architecture
-- Reporting & Data Analytics
-- Unity & Game Development
 
-## 🚀 Current Projects
+**Database & Backend**
+- SQL Server & T-SQL
+- Entity Framework Core
+- REST APIs & Application Integrations
+- Background Services & Automation
+- Reporting & Data Analytics
+
+**Architecture & Tools**
+- Software Architecture & System Design
+- Clean Architecture & Vertical Slice Architecture
+- Dependency Injection & Design Patterns
+- GitHub, Git & Azure DevOps
+- AI-Assisted Development & MCP
+
+## 🚀 What I'm Building
 
 ### Blazor Studio
 
-A Windows Forms-inspired visual development environment for modern Blazor applications.
+A Windows Forms-inspired visual development environment for building modern Blazor applications.
 
-The goal is to simplify UI development through visual design tools while preserving developer ownership and control over C# and Razor code.
+I've always appreciated how straightforward it was to build desktop applications with the Windows Forms designer. Blazor Studio is my attempt to bring that same experience to modern .NET web development.
 
-Long-term plans include:
+The idea is simple. Drag and drop components, visually design pages, configure properties, and retain full ownership of your C# and Razor code.
 
-- Standalone desktop application
+Where I'm taking it:
+
+- Standalone desktop designer
+- Drag-and-drop component development
+- Visual property and event configuration
 - Reusable NuGet designer package
 - Visual Studio extension
-- Third-party component integration
+- Third-party component support
 
-[Explore Blazor Studio](https://github.com/txjohnnypops79/BlazorStudio-Releases) | [Join Discord](https://discord.gg/VGbJdApYM)
+[Explore Blazor Studio](https://github.com/txjohnnypops79/BlazorStudio-Releases) · [Join the Discord](https://discord.gg/VGbJdApYM)
 
-## 🌱 Currently Exploring
+### Inventory
 
-- Modern .NET development
-- Clean Architecture and Vertical Slice Architecture
-- AI-assisted development
-- Model Context Protocol (MCP)
-- Application security and scalability
-- Developer productivity tools
-- Game development
+A **personal** SaaS inventory management platform built from the ground up using .NET, Blazor WebAssembly, ASP.NET Core, and SQL Server.
 
-## 🤝 Collaboration
+This project brings together my professional experience in inventory management and my passion for software development.
 
-I'm interested in connecting with developers who share an interest in .NET, Blazor, software architecture, developer tooling, and innovative software solutions.
+Some of the areas I'm working on include:
 
-## 📫 Contact
+- Multi-company inventory management
+- Purchasing, replenishment, and receiving
+- Serialized asset tracking
+- Jobs and work orders
+- Inventory transactions and audit history
+- Mobile technician workflows
+- Background processing and external integrations
 
-- Email: xpcrepair23@gmail.com
-- GitHub: [@txjohnnypops79](https://github.com/txjohnnypops79)
+It's an ongoing project where I get to explore architecture, performance, scalability, and the challenges of building a complete business application.
+
+*Currently maintained in a private repository.*
+
+## 🧠 What I'm Exploring
+
+I'm constantly finding something new to learn. Lately, I've been spending time on:
+
+- Advanced C# and modern .NET development
+- AI agents and Model Context Protocol (MCP)
+- Building developer tools and visual designers
+- Application security and performance
+- Desktop and cross-platform application development
+- Software automation
+- Unity, Unreal Engine, and 3D modeling with Blender
+
+## 🛠️ Beyond Software
+
+My curiosity doesn't stop at programming.
+
+I enjoy working on computers, electronics, networking, 3D printing, home improvement projects, automotive technology, and pretty much anything that gives me an opportunity to take something apart and figure out how it works.
+
+If there's a way to build it myself, I'll probably give it a shot.
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with other developers, exchange ideas, learn from different perspectives, and talk about software development.
+
+Especially if you're interested in .NET, Blazor, developer tooling, automation, or building your own software products.
+
+- 📧 [Email](mailto:xpcrepair23@gmail.com)
+- 🐙 [GitHub](https://github.com/txjohnnypops79)
+- 💬 [Discord](https://discord.gg/VGbJdApYM)
 
 ---
 
-**Always learning. Always building. Always improving.**
+**Always learning. Always building. Occasionally breaking things.**
 
-*This GitHub account primarily contains personal projects and experiments. Professional and enterprise development work is maintained in separate, private environments.*
+*This GitHub account primarily contains my personal projects, independent software development, and experiments. My professional and enterprise development work is maintained in separate, private environments.*
